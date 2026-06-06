@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afghan Geeks Course Explorer</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><h1>Afghan Geeks Course Explorer</h1>
+        <p>Explore available courses and find the best learning path</p></div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Categories</a></li>
+        </ul>
+    </nav>
+
+        <button id="themeBtn">
+            🌙 Toggle Theme
+        </button>
+
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search Courses..."
+        >
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filters">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Frontend">Frontend</button>
+        <button class="filter-btn" data-category="Backend">Backend</button>
+        <button class="filter-btn" data-category="AI">AI</button>
+        <button class="filter-btn" data-category="Design">Design</button>
+
+        <button id="availableBtn">Available Only</button>
+    </section>
+
+    <!-- Course Counter -->
+    <section class="counter-section">
+        <p id="CourseCount">Showing 0 Courses</p>
+    </section>
+
+    <!-- Bonus Challenge -->
+    <section class="bonus-section">
+        <button id="findAiBtn">
+            Find First AI Course
+        </button>
+    </section>
+
+    <!-- Courses Container -->
+    <main id="courseContainer"></main>
+
+    <script src="script2.js"></script>
+
+</body>
+</html>
